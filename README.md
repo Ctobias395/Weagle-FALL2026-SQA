@@ -1,3 +1,27 @@
+# Weagle - Fall 2026 SQA Project
+
+**Team Name:** Weagle  
+**Team Member:** Cameron Tobias  
+**Course:** COMP 5710/6710 - Software Quality Assurance
+
+## Project Description
+
+This project integrates automated fuzz testing, forensic logging, and continuous integration into the existing Slikube Python application.
+
+## Implemented Features
+
+- Automated fuzz testing of 10 Python methods with 1,000 test cases.
+- Forensic logging integrated into 10 Python methods.
+- Automated testing through GitHub Actions.
+- Automatic generation of testing results and forensic logs.
+
+## Project Report
+
+The complete project report, testing results, replication instructions, and screenshots can be found in [SQA-REPO.md](SQA-REPO.md).
+
+## Continuous Integration
+
+The automated workflow and generated testing artifacts can be accessed through the Actions tab of this repository.
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) 
 
 [![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)

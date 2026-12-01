@@ -1,0 +1,931 @@
+{
+    "random_seed": 42,
+    "methods_tested": 10,
+    "total_tests": 1000,
+    "passed": 870,
+    "bug_occurrences": 130,
+    "tests_per_method": {
+        "checkIfWeirdYAML": 100,
+        "keyMiner": 100,
+        "getKeyRecursively": 100,
+        "getValuesRecursively": 100,
+        "checkIfValidK8SYaml": 100,
+        "getValsFromKey": 100,
+        "checkIfValidHelm": 100,
+        "readYAMLAsStr": 100,
+        "checkParseError": 100,
+        "loadMultiYAML": 100
+    },
+    "bugs": [
+        {
+            "method": "getKeyRecursively",
+            "test": 3,
+            "input": "({'first': {'nested': 3848}, 'second': {'target': 'gTpigTHKbfoLISRABr1Vj'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 13,
+            "input": "({'first': {'nested': 2403}, 'second': {'target': 'rnVgxwvqcCh'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 23,
+            "input": "({'first': {'nested': 1850}, 'second': {'target': 'IZM'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 33,
+            "input": "({'first': {'nested': 5147}, 'second': {'target': 'leOV911xCZkwPRQeNHp'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 43,
+            "input": "({'first': {'nested': 311}, 'second': {'target': 'q5QnuVdYXye4J'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 53,
+            "input": "({'first': {'nested': -1391}, 'second': {'target': 'Oy4CqpI'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 55,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_5.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 63,
+            "input": "({'first': {'nested': -6345}, 'second': {'target': 'K3yn9FfcgMXAdx9G81aSQHqN'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 73,
+            "input": "({'first': {'nested': 6635}, 'second': {'target': 'AC72qFl41s'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 83,
+            "input": "({'first': {'nested': -5880}, 'second': {'target': 'mxk754LEgw9YooJeTY8H'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 93,
+            "input": "({'first': {'nested': -3060}, 'second': {'target': 'O6kGL'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 95,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_9.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 100,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_9.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 103,
+            "input": "({'first': {'nested': -6824}, 'second': {'target': 'HTmt9OBGhnuKoneNo41eoPni6JDWYl'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 113,
+            "input": "({'first': {'nested': -9517}, 'second': {'target': 'AACTP9gyv1plBArp5B1Id9'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 123,
+            "input": "({'first': {'nested': 5913}, 'second': {'target': '50k'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 133,
+            "input": "({'first': {'nested': 8978}, 'second': {'target': 'nydx9qWCA79ISjs8'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 143,
+            "input": "({'first': {'nested': -2179}, 'second': {'target': 'HUdKF0j7elKPoh3pKMzKG5mS'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 153,
+            "input": "({'first': {'nested': -7600}, 'second': {'target': 'yPstUeC99'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 155,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_15.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 163,
+            "input": "({'first': {'nested': -6218}, 'second': {'target': 'nq522wjZRL9OaYsP6i'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 173,
+            "input": "({'first': {'nested': -5824}, 'second': {'target': 'gIqLSmNqE40fAraVNqTIAae24HZKj'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 183,
+            "input": "({'first': {'nested': -8693}, 'second': {'target': 't3'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 193,
+            "input": "({'first': {'nested': -2543}, 'second': {'target': 'wQPvI28U5okXkzl5WzPTpjRxcDm4v'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 195,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_19.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 200,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_19.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 203,
+            "input": "({'first': {'nested': 7570}, 'second': {'target': 'blu17rNy'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 213,
+            "input": "({'first': {'nested': 6758}, 'second': {'target': '6h8l7qgATtL'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 223,
+            "input": "({'first': {'nested': -9945}, 'second': {'target': 'xJpR'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 233,
+            "input": "({'first': {'nested': -5830}, 'second': {'target': '5HSUPwePut0Sstzys'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 243,
+            "input": "({'first': {'nested': -9987}, 'second': {'target': 'A6P3MsH'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 253,
+            "input": "({'first': {'nested': -4440}, 'second': {'target': 'rAJOCBnD3X'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 255,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_25.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 263,
+            "input": "({'first': {'nested': -6508}, 'second': {'target': 'fFNuYUPnmbpD0ezNmREpOa'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 273,
+            "input": "({'first': {'nested': 7081}, 'second': {'target': 'Ak7Gdp0CXP9K63LSFZH3UDqpN'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 283,
+            "input": "({'first': {'nested': 3767}, 'second': {'target': 'MrerqtHioRRdzHzm'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 293,
+            "input": "({'first': {'nested': 7895}, 'second': {'target': '4KR1VxavU07zU'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 295,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_29.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 300,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_29.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 303,
+            "input": "({'first': {'nested': 3813}, 'second': {'target': 'LnnBbuQzkChMbyIbNiCdxnuVxU'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 313,
+            "input": "({'first': {'nested': -8984}, 'second': {'target': 'ZDUd7ne7c'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 323,
+            "input": "({'first': {'nested': 2087}, 'second': {'target': 'mbjhPInR'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 333,
+            "input": "({'first': {'nested': 8962}, 'second': {'target': 'L7SWkt'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 343,
+            "input": "({'first': {'nested': 8867}, 'second': {'target': '5'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 353,
+            "input": "({'first': {'nested': 1868}, 'second': {'target': '4x6mKZpRsQXXJcHPeOaAEA'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 355,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_35.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 363,
+            "input": "({'first': {'nested': 6197}, 'second': {'target': '3CjkGOM5WCZKtp5rBUJPu'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 373,
+            "input": "({'first': {'nested': 4868}, 'second': {'target': 'uEvqrK2IGlozIoDSBbszpPwIv9Iv'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 383,
+            "input": "({'first': {'nested': -940}, 'second': {'target': 'toStU6QlT'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 393,
+            "input": "({'first': {'nested': -6262}, 'second': {'target': 'KVL8ZswsRhcds6NUgarDv7p1'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 395,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_39.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 400,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_39.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 403,
+            "input": "({'first': {'nested': -2141}, 'second': {'target': 'eEJQjY6fpIzKMWx4sKAJd7gVMqf'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 413,
+            "input": "({'first': {'nested': -560}, 'second': {'target': 'IjzQDc'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 423,
+            "input": "({'first': {'nested': -1080}, 'second': {'target': 'r1eoqXKXmhnjqidXKZ5BDsy'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 433,
+            "input": "({'first': {'nested': 7005}, 'second': {'target': 'HBL3TLboP1KbVYJVk'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 443,
+            "input": "({'first': {'nested': 6862}, 'second': {'target': 'Br9BY8DztgjzEPyVcfphV'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 453,
+            "input": "({'first': {'nested': 6330}, 'second': {'target': '9OHzlwUMVmI5BRh8LojIIf94ChZ'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 455,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_45.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 463,
+            "input": "({'first': {'nested': -3819}, 'second': {'target': 'SFqZ8pIx5F21rWz5FYrsK9EjHvIHCt'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 473,
+            "input": "({'first': {'nested': -4942}, 'second': {'target': 'ox1ztD4x9XOj7h7ug0g4ai1'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 483,
+            "input": "({'first': {'nested': 3024}, 'second': {'target': 'D8u'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 493,
+            "input": "({'first': {'nested': -9052}, 'second': {'target': 'euPH7M3EHMoQrof8VRgks'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 495,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_49.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 500,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_49.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 503,
+            "input": "({'first': {'nested': 1746}, 'second': {'target': 'ud'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 513,
+            "input": "({'first': {'nested': -1678}, 'second': {'target': 'ApzQlkLxQEKo'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 523,
+            "input": "({'first': {'nested': 5833}, 'second': {'target': 'paX3QjBvKNAp0mx'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 533,
+            "input": "({'first': {'nested': -326}, 'second': {'target': 'oJJ9'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 543,
+            "input": "({'first': {'nested': 2969}, 'second': {'target': '8'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 553,
+            "input": "({'first': {'nested': -2460}, 'second': {'target': 'a1W84UZ3W'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 555,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_55.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 563,
+            "input": "({'first': {'nested': 1988}, 'second': {'target': 'XnlpUVQigMcWcwi4uzmW'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 573,
+            "input": "({'first': {'nested': 8262}, 'second': {'target': 'Fqk467s1XDeUnPPy0'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 583,
+            "input": "({'first': {'nested': 8396}, 'second': {'target': 'fyqhwUqxNxPD'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 593,
+            "input": "({'first': {'nested': -6816}, 'second': {'target': '4ndZ4szi6sE'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 595,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_59.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 600,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_59.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 603,
+            "input": "({'first': {'nested': -4937}, 'second': {'target': '3iCPU6zU'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 613,
+            "input": "({'first': {'nested': 8160}, 'second': {'target': 'zgEz6cwB61gQH8wylh0CPNLbWphJe'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 623,
+            "input": "({'first': {'nested': -5259}, 'second': {'target': 'KYoWWKr'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 633,
+            "input": "({'first': {'nested': 1738}, 'second': {'target': 'HXg1i'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 643,
+            "input": "({'first': {'nested': -7353}, 'second': {'target': 'WKaqhAhdBwKCnMT4OsNb90AgSB'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 653,
+            "input": "({'first': {'nested': -6251}, 'second': {'target': 'LerNHu9GCLg'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 655,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_65.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 663,
+            "input": "({'first': {'nested': 3858}, 'second': {'target': 'O2I1A3zZyTttp7QDffAUxid7IPz2'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 673,
+            "input": "({'first': {'nested': -4056}, 'second': {'target': '4drtgFjD0vIhroAIVMPILOQbqV5v'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 683,
+            "input": "({'first': {'nested': 9435}, 'second': {'target': 'iOeT8fGxCjtu6K2jUdfBALznFvgQ'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 693,
+            "input": "({'first': {'nested': 8308}, 'second': {'target': 'Gtn9dm6VVrhEAiHo'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 695,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_69.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 700,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_69.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 703,
+            "input": "({'first': {'nested': -4491}, 'second': {'target': 'PvyUBCetAzNrz7k6CQwBgBye1Un'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 713,
+            "input": "({'first': {'nested': 1448}, 'second': {'target': 'FhF'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 723,
+            "input": "({'first': {'nested': 8472}, 'second': {'target': 'TYYojmLVOkVE'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 733,
+            "input": "({'first': {'nested': -8656}, 'second': {'target': 'JQ2N9u8tBDNXKveCcwrN8fKxJ'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 743,
+            "input": "({'first': {'nested': 7172}, 'second': {'target': '4JlLF7BYZ8fOcR9'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 753,
+            "input": "({'first': {'nested': -7330}, 'second': {'target': 'Lw4yWQdNuuIxp07Lj'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 755,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_75.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 763,
+            "input": "({'first': {'nested': -9403}, 'second': {'target': 'P4tOPhRfINuhR694fPF'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 773,
+            "input": "({'first': {'nested': 7253}, 'second': {'target': 't6vVl9jsWFHT'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 783,
+            "input": "({'first': {'nested': -5706}, 'second': {'target': 'P2'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 793,
+            "input": "({'first': {'nested': 8691}, 'second': {'target': 'xkZVYkBzPoBrUBHtYDZw'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 795,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_79.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 800,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_79.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 803,
+            "input": "({'first': {'nested': -660}, 'second': {'target': 'CrxG7YXipN2Ig00'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 813,
+            "input": "({'first': {'nested': -5172}, 'second': {'target': 'Vq4'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 823,
+            "input": "({'first': {'nested': 7983}, 'second': {'target': 'B6nBvbdFo9xb50OXirZRiRBaepZ'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 833,
+            "input": "({'first': {'nested': 7828}, 'second': {'target': 'LAWohoNMdZEHNJSsavJlPGw7'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 843,
+            "input": "({'first': {'nested': 1093}, 'second': {'target': 'WFb2cxxUweoOgKUiv'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 853,
+            "input": "({'first': {'nested': 3107}, 'second': {'target': 'NZQ8DliS6cmX2ttyYDcOr1cOqXB'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 855,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_85.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 863,
+            "input": "({'first': {'nested': 4252}, 'second': {'target': 'B7vlQwXqfAA9lsgusBSkBBT4'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 873,
+            "input": "({'first': {'nested': 9908}, 'second': {'target': 'NXdPzFUjb'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 883,
+            "input": "({'first': {'nested': -1423}, 'second': {'target': 'WceWwxJLQ6xVJGyOphTExI'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 893,
+            "input": "({'first': {'nested': -6024}, 'second': {'target': 'qB9r4Eh0C3BfQ0tveH30S5NXF'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 895,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_89.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 900,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_89.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 903,
+            "input": "({'first': {'nested': -5748}, 'second': {'target': 'XoEwJC8'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 913,
+            "input": "({'first': {'nested': -8185}, 'second': {'target': '2eySDzzJhteCGhZIKViF'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 923,
+            "input": "({'first': {'nested': 8899}, 'second': {'target': 'hjkuRv630pNIhsHFk6jOSL0IZbc'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 933,
+            "input": "({'first': {'nested': 3306}, 'second': {'target': 'OVzNEMr7D'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 943,
+            "input": "({'first': {'nested': 1317}, 'second': {'target': 'CQjzCvi1t9'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 953,
+            "input": "({'first': {'nested': -4767}, 'second': {'target': 'iwItCqpgrxMp1'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 955,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_95.yaml',)",
+            "error_type": "IndexError",
+            "error": "list index out of range"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 963,
+            "input": "({'first': {'nested': 8686}, 'second': {'target': 'uJtVEFEtb6F7nvdE2ODH0A2TVwy'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 973,
+            "input": "({'first': {'nested': -8516}, 'second': {'target': 'mIeFVr9Qh8yXv6UmFF'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 983,
+            "input": "({'first': {'nested': 5523}, 'second': {'target': 'iu'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "getKeyRecursively",
+            "test": 993,
+            "input": "({'first': {'nested': 3649}, 'second': {'target': 'CLFuMk9TsuZHRsYwP'}}, [])",
+            "error_type": "AssertionError",
+            "error": "Unexpected result"
+        },
+        {
+            "method": "checkIfValidK8SYaml",
+            "test": 995,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_99.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        },
+        {
+            "method": "loadMultiYAML",
+            "test": 1000,
+            "input": "('C:\\\\Users\\\\camer\\\\AppData\\\\Local\\\\Temp\\\\tmppinkpju2\\\\test_99.yaml',)",
+            "error_type": "TypeError",
+            "error": "expected string or bytes-like object, got 'ScalarFloat'"
+        }
+    ]
+}
