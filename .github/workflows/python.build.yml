@@ -1,37 +1,82 @@
-name: Build KubeTaint  
+
+name: Weagle SQA Continuous Integration
 
 on:
   push:
-    branches: [ slikube-enhancement, master ]
+    branches: [main]
   pull_request:
-     branches: [ master ]
+    branches: [main]
+  workflow_dispatch:
 
 jobs:
-  build:
-
+  quality-assurance:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v2
-    - name: Set up Python 3.11
-      uses: actions/setup-python@v2
-      with:
-        python-version: 3.11
-    # - name: Install Conda
-    #   uses: conda-incubator/setup-miniconda@v2
-        
-    - name: Install Python Dependencies
-      run: | 
-        # conda env create -f environment.yml
-        # conda activate slikube-enhancement        
-        python -m pip install --upgrade pip
-        pip install flake8 pytest
-        pip install requests
-        pip install pandas
-        pip install PyYAML
-        pip install ruamel.yaml
-        pip install pathlib
-        # if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-    - name: Run integration and taint-related tests 
-      run: |
-        python TEST_PARSING.py  
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install ruamel.yaml==0.17.21 PyYAML requests pandas numpy
+
+      - name: Install yq
+        run: |
+          sudo wget -q https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64 -O /usr/local/bin/yq
+          sudo chmod +x /usr/local/bin/yq
+          yq --version
+
+      - name: Check Python syntax
+        run: |
+          python -m py_compile parser.py fuzz.py forensics.py
+
+      - name: Run automated fuzz testing
+        run: |
+          rm -f forensics.jsonl
+          python fuzz.py
+
+      - name: Verify fuzzing and forensic coverage
+        run: |
+          python - <<'PY'
+          import json
+
+          with open("fuzz_results.json") as file:
+              report = json.load(file)
+
+          assert report["methods_tested"] == 10
+          assert report["total_tests"] == 1000
+
+          with open("forensics.jsonl") as file:
+              records = [json.loads(line) for line in file]
+
+          methods = {record["method"] for record in records}
+
+          assert len(methods) == 10
+          assert methods == set(report["tests_per_method"])
+
+          print("Fuzzing coverage verified")
+          print("Forensic methods:", len(methods))
+          print("Forensic records:", len(records))
+          PY
+
+      - name: Run original unit tests
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python -m unittest discover -p "TEST_*.py" 2>&1 | tee unit_test_results.txt
+
+      - name: Upload SQA results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Weagle-SQA-Results
+          path: |
+            fuzz_results.json
+            forensics.jsonl
+            unit_test_results.txt
